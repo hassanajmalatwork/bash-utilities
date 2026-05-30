@@ -1,0 +1,24 @@
+$ ./scripts/git_quick_commit.sh "wip: refactoring auth flow"
+Staging all changes...
+Committing on 'feature/auth-rewrite': checkpoint 2026-05-30 15:55:02 - wip: refactoring auth flow
+[feature/auth-rewrite 7a18c9e] checkpoint 2026-05-30 15:55:02 - wip: refactoring auth flow
+ 4 files changed, 38 insertions(+), 21 deletions(-)
+To github.com:hassanajmalatwork/sample-app.git
+   3f0b1aa..7a18c9e  feature/auth-rewrite -> feature/auth-rewrite
+Done.
+
+
+$ ./scripts/git_quick_commit.sh
+Working tree is clean. Nothing to commit.
+
+
+$ ./scripts/git_quick_commit.sh
+error: refusing to quick-commit on 'main'. Switch to a feature branch.
+
+
+$ ./scripts/git_quick_commit.sh --no-push
+Staging all changes...
+Committing on 'feature/auth-rewrite': checkpoint 2026-05-30 15:57:44
+[feature/auth-rewrite a92f33b] checkpoint 2026-05-30 15:57:44
+ 1 file changed, 6 insertions(+)
+Skipping push (--no-push). Done.

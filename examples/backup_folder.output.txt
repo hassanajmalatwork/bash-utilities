@@ -1,0 +1,15 @@
+$ ./scripts/backup_folder.sh ~/projects/notes
+Archiving '/home/hassan/projects/notes' -> '/home/hassan/projects/notes_2026-05-30_154122.tar.gz'
+Done. Archive size: 3.4M
+Saved to: /home/hassan/projects/notes_2026-05-30_154122.tar.gz
+
+
+$ ./scripts/backup_folder.sh /var/www/site /mnt/backups
+destination '/mnt/backups' doesn't exist - creating it.
+Archiving '/var/www/site' -> '/mnt/backups/site_2026-05-30_154208.tar.gz'
+Done. Archive size: 218M
+Saved to: /mnt/backups/site_2026-05-30_154208.tar.gz
+
+
+$ ./scripts/backup_folder.sh /not/a/real/path
+error: source '/not/a/real/path' is not a directory

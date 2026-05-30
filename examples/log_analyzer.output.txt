@@ -1,0 +1,34 @@
+$ ./scripts/log_analyzer.sh /var/log/nginx/access.log 5
+================================================================
+ Log file : /var/log/nginx/access.log
+ Lines    : 48211
+ Top N    : 5
+================================================================
+
+-- Top 5 client IPs --
+   12184  203.0.113.42
+    7402  198.51.100.17
+    5118  192.0.2.88
+    3990  198.51.100.221
+    2840  203.0.113.7
+
+-- Top 5 endpoints --
+   18402  /
+    9123  /api/v1/health
+    6011  /static/main.css
+    4892  /static/app.js
+    2104  /api/v1/users/me
+
+-- Status codes --
+   41208  200
+    4920  304
+    1402  404
+     412  500
+     201  301
+      68  502
+
+Done.
+
+
+$ ./scripts/log_analyzer.sh
+usage: ./scripts/log_analyzer.sh <log-file> [top-n]

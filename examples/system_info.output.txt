@@ -1,0 +1,38 @@
+$ ./scripts/system_info.sh
+
+## OS
+--------------------------------------------------
+  Distribution : Ubuntu 24.04.1 LTS
+  Kernel       : Linux 6.8.0-45-generic x86_64
+  Hostname     : devbox-01
+  Uptime       : up 4 days, 7 hours, 22 minutes
+  Now          : 2026-05-30 15:48:11 UTC
+
+## CPU
+--------------------------------------------------
+  Model        : Intel(R) Core(TM) i7-12700H @ 2.30GHz
+  Logical CPUs : 20
+  Load (1/5/15): 0.42 0.51 0.38
+
+## Memory
+--------------------------------------------------
+                 total        used        free      shared  buff/cache   available
+  Mem:            31Gi       8.4Gi        14Gi       412Mi       9.2Gi        22Gi
+
+## Disk
+--------------------------------------------------
+  Filesystem      Size  Used Avail Use% Mounted on
+  /dev/nvme0n1p2  468G  189G  256G  43% /
+  tmpfs           3.2G   12M  3.2G   1% /run
+  /dev/nvme0n1p1  511M  6.1M  505M   2% /boot/efi
+  tmpfs            16G  144K   16G   1% /dev/shm
+
+## Network
+--------------------------------------------------
+  Iface (default): wlp0s20f3
+  IPv4           : 192.168.1.42/24
+  All IPv4:
+    wlp0s20f3    192.168.1.42/24
+    docker0      172.17.0.1/16
+
+Done.

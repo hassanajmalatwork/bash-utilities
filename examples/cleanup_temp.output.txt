@@ -1,0 +1,22 @@
+$ ./scripts/cleanup_temp.sh ~/.cache 30
+Scanning /home/hassan/.cache for files older than 30 days...
+
+Found 142 file(s) older than 30 days. First few:
+  /home/hassan/.cache/thumbnails/large/3a7f1e0b4c.png
+  /home/hassan/.cache/thumbnails/large/9c2d8f10aa.png
+  /home/hassan/.cache/mozilla/firefox/abc.default-release/cache2/entries/0001
+  /home/hassan/.cache/pip/wheels/2a/77/old-package-1.2.0.whl
+  /home/hassan/.cache/chromium/Default/Code Cache/js/index
+  ... and 137 more.
+
+Delete these 142 file(s)? [y/N] y
+Removed 142 of 142 file(s) from /home/hassan/.cache.
+
+
+$ ./scripts/cleanup_temp.sh /tmp 7
+Scanning /tmp for files older than 7 days...
+Nothing to clean - no files older than 7 days.
+
+
+$ ./scripts/cleanup_temp.sh
+usage: ./scripts/cleanup_temp.sh [-y] <directory> [days]
